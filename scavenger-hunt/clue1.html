@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clue 1</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="clue1">
+  <div class="container">
+    <div class="card">
+      <div class="badge">Clue 1</div>
+      <h1>Voices in the Quiet</h1>
+      <p class="subtitle">Watch the video and solve the clue below.</p>
+      <div class="video-wrap">
+        <video controls width="100%">
+          <source src="videos/clue1.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p><strong>Riddle:</strong> I speak without a mouth and hear without ears. What am I?</p>
+      <div class="controls">
+        <input id="answer" type="text" placeholder="Type your answer">
+        <button id="submitBtn" onclick="checkAnswer('clue1')">Submit</button>
+      </div>
+      <div id="message" class="msg"></div>
+      <div class="footer"><span class="link-like" onclick="history.back()">⟵ Back</span></div>
+    </div>
+  </div>
+</body>
+</html>

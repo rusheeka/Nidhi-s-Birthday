@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clue 2</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="clue2">
+  <div class="container">
+    <div class="card">
+      <div class="badge">Clue 2</div>
+      <h1>Time on My Side</h1>
+      <p class="subtitle">Watch the video and solve the clue below.</p>
+      <div class="video-wrap">
+        <video controls width="100%">
+          <source src="videos/clue2.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p><strong>Riddle:</strong> What has hands but cannot clap?</p>
+      <div class="controls">
+        <input id="answer" type="text" placeholder="Type your answer">
+        <button id="submitBtn" onclick="checkAnswer('clue2')">Submit</button>
+      </div>
+      <div id="message" class="msg"></div>
+      <div class="footer"><span class="link-like" onclick="history.back()">⟵ Back</span></div>
+    </div>
+  </div>
+</body>
+</html>

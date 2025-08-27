@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clue 4</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body data-page="clue4">
+  <div class="container">
+    <div class="card">
+      <div class="badge">Clue 4</div>
+      <h1>Where in the World?</h1>
+      <p class="subtitle">Watch the video and solve the clue below.</p>
+      <div class="video-wrap">
+        <video controls width="100%">
+          <source src="videos/clue4.mp4" type="video/mp4">
+        </video>
+      </div>
+      <p><strong>Riddle:</strong> I have cities but no houses, mountains but no trees, and water but no fish. What am I?</p>
+      <div class="controls">
+        <input id="answer" type="text" placeholder="Type your answer">
+        <button id="submitBtn" onclick="checkAnswer('clue4')">Submit</button>
+      </div>
+      <div id="message" class="msg"></div>
+      <div class="footer"><span class="link-like" onclick="history.back()">⟵ Back</span></div>
+    </div>
+  </div>
+</body>
+</html>
